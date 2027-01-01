@@ -484,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/A-bhi-del/DSA-problems/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/A-bhi-del/DSA-problems/tree/master/0278-first-bad-version) |
 | [0400-nth-digit](https://github.com/A-bhi-del/DSA-problems/tree/master/0400-nth-digit) |
 | [0754-reach-a-number](https://github.com/A-bhi-del/DSA-problems/tree/master/0754-reach-a-number) |
 | [0911-online-election](https://github.com/A-bhi-del/DSA-problems/tree/master/0911-online-election) |
@@ -898,4 +899,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1036-escape-a-large-maze](https://github.com/A-bhi-del/DSA-problems/tree/master/1036-escape-a-large-maze) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/A-bhi-del/DSA-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
